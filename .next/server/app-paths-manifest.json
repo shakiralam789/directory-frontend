@@ -1,0 +1,22 @@
+{
+  "/(admin)/super-admin/audit/page": "app/(admin)/super-admin/audit/page.js",
+  "/(admin)/super-admin/categories/page": "app/(admin)/super-admin/categories/page.js",
+  "/(admin)/super-admin/feature-flags/page": "app/(admin)/super-admin/feature-flags/page.js",
+  "/(admin)/super-admin/monetization/page": "app/(admin)/super-admin/monetization/page.js",
+  "/(admin)/super-admin/page": "app/(admin)/super-admin/page.js",
+  "/(admin)/super-admin/providers/page": "app/(admin)/super-admin/providers/page.js",
+  "/(admin)/super-admin/tenants/page": "app/(admin)/super-admin/tenants/page.js",
+  "/(admin)/super-admin/users/page": "app/(admin)/super-admin/users/page.js",
+  "/(admin)/super-admin/verification/page": "app/(admin)/super-admin/verification/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(auth)/register/page": "app/(auth)/register/page.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/analytics/page": "app/analytics/page.js",
+  "/list/page": "app/list/page.js",
+  "/page": "app/page.js",
+  "/provider/[id]/page": "app/provider/[id]/page.js",
+  "/search/page": "app/search/page.js"
+}

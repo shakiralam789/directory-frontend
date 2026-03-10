@@ -1,0 +1,22 @@
+{
+  "/(admin)/super-admin/audit/page": "/super-admin/audit",
+  "/(admin)/super-admin/categories/page": "/super-admin/categories",
+  "/(admin)/super-admin/feature-flags/page": "/super-admin/feature-flags",
+  "/(admin)/super-admin/monetization/page": "/super-admin/monetization",
+  "/(admin)/super-admin/page": "/super-admin",
+  "/(admin)/super-admin/providers/page": "/super-admin/providers",
+  "/(admin)/super-admin/tenants/page": "/super-admin/tenants",
+  "/(admin)/super-admin/users/page": "/super-admin/users",
+  "/(admin)/super-admin/verification/page": "/super-admin/verification",
+  "/(auth)/login/page": "/login",
+  "/(auth)/register/page": "/register",
+  "/(dashboard)/dashboard/page": "/dashboard",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/analytics/page": "/analytics",
+  "/list/page": "/list",
+  "/page": "/",
+  "/provider/[id]/page": "/provider/[id]",
+  "/search/page": "/search"
+}
