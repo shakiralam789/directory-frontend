@@ -1,5 +1,0 @@
-1:"$Sreact.fragment"
-2:I[97367,["/_next/static/chunks/7db3cf24d786be90.js","/_next/static/chunks/d465569ef86dcc88.js","/_next/static/chunks/b80c5d83553ece5f.js","/_next/static/chunks/3f7f008fa6ec8c51.js","/_next/static/chunks/36cc01d5d0cce178.js"],"ViewportBoundary"]
-3:I[97367,["/_next/static/chunks/7db3cf24d786be90.js","/_next/static/chunks/d465569ef86dcc88.js","/_next/static/chunks/b80c5d83553ece5f.js","/_next/static/chunks/3f7f008fa6ec8c51.js","/_next/static/chunks/36cc01d5d0cce178.js"],"MetadataBoundary"]
-4:"$Sreact.suspense"
-0:{"buildId":"cSiYRhUohGRbEGRWW8HPM","rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Thotic Directory"}],["$","meta","1",{"name":"description","content":"Wellness & professional services directory"}]]}]}]}],null]}],"loading":null,"isPartial":false}
